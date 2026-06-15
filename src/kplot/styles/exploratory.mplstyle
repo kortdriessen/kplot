@@ -1,0 +1,86 @@
+##### Base look
+figure.figsize: 8, 5
+figure.dpi: 120
+figure.facecolor: FBFBFD
+axes.facecolor: FFFFFF
+axes.edgecolor: 282726
+axes.linewidth: 0.8
+axes.spines.top: False
+axes.spines.right: False
+axes.labelcolor: 282726
+axes.titlecolor: 1C1B1A
+axes.unicode_minus: True
+axes.titlelocation: left
+axes.titleweight: semibold
+axes.titlesize: 12
+axes.labelsize: 11
+axes.titlepad: 6.0
+
+##### Fonts
+font.family: sans-serif
+font.sans-serif: DejaVu Sans, Arial, Helvetica
+font.size: 10
+mathtext.fontset: dejavusans
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: none
+
+##### Color cycle (colorblind-aware, distinct)
+# blue, vermilion, bluish green, purple, orange, sky, rose, grey
+axes.prop_cycle: cycler('color', ['1F77B4','D55E00','009E73','8E6FBD','E68600','56B1F7','CC79A7','6E7783'])
+
+##### Lines/markers
+lines.linewidth: 1.6
+lines.markersize: 4.5
+lines.solid_capstyle: round
+lines.solid_joinstyle: round
+lines.antialiased: True
+
+##### Ticks
+xtick.direction: in
+ytick.direction: in
+xtick.major.size: 4
+ytick.major.size: 4
+xtick.major.width: 0.8
+ytick.major.width: 0.8
+xtick.minor.visible: True
+ytick.minor.visible: True
+xtick.minor.size: 2.5
+ytick.minor.size: 2.5
+xtick.color: 282726
+ytick.color: 282726
+xtick.top: False
+ytick.right: False
+
+##### Grid (light, precise)
+axes.grid: True
+grid.color: 878580
+grid.alpha: 0.10
+grid.linestyle: -
+grid.linewidth: 0.5
+
+##### Legend
+legend.frameon: False
+legend.fontsize: 9.5
+legend.title_fontsize: 10.5
+legend.borderaxespad: 0.6
+legend.handlelength: 1.6
+
+##### Errorbars & boxes
+errorbar.capsize: 2.0
+boxplot.flierprops.marker: o
+boxplot.flierprops.markerfacecolor: none
+boxplot.flierprops.markeredgewidth: 0.8
+
+##### Images
+image.cmap: viridis
+image.interpolation: nearest
+image.origin: upper
+
+##### Saving/exports
+savefig.dpi: 150
+savefig.facecolor: FBFBFD
+savefig.edgecolor: FBFBFD
+savefig.transparent: False
+savefig.format: png
+axes.formatter.limits: -3, 4

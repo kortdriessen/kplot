@@ -1,0 +1,50 @@
+[project]
+name = "kplot"
+version = "0.1.0"
+description = "Scientific plotting library for fast, repeatable, publication-quality figures"
+readme = "README.md"
+authors = [
+    { name = "Kort Driessen", email = "driessenkort@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "numpy>=1.26",
+    "polars>=1.0",
+    "xarray>=2024.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0",
+    "ruff>=0.13.0",
+    "ty>=0.0.47",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.28,<0.10.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+addopts = "-p no:napari -p no:napari-plugin-engine -p no:npe2"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+preview = true
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["wisco_slap", "slap2_py", "electro_py", "loupe", "wisynaptic", "kplot"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"
+
+[tool.ty.environment]
+python-version = "3.12"
+root = ["./src"]
